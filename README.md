@@ -24,8 +24,12 @@ Le but de cette activité est de tester les élèves de 2ème secondaire selon l
 La partie traitée spécifiquement ici concerne le volet n°2 (Le numérique) et plus précisement les thèmes de la navigation web et de la qualité de l'information.
 # Activité 3 :
 ## Description :
-Le but de cette activité est de tester les élèves de 1ére secondaire selon les attendus du réferentiel de FMTTN du tronc commun (FWB).
+Le but de cette activité est de tester les élèves de 1ère secondaire selon les attendus du réferentiel de FMTTN du tronc commun (FWB).
 La partie traitée ici concerne notemment l'utilisation de l'explorateur de fichiers.
+# Activité 4 :
+## Description :
+Le but de cette activité est de tester les élèves de 1ère secondaire selon les attendus du réferentiel de FMTTN du tronc commun (FWB).
+La partie traitée du réferentiel est : "Repérer les informations relatives à la vie privée, lors de l’encodage de données personnelles".
 
 # SOURCES
 En général :
@@ -44,7 +48,7 @@ En général :
   - L'intelligence artificielle ChatGPT a été utilisée en partie pour la rédaction de certaines activités
 
 # AUTEUR
-Cette activité à été imaginé et crée par Saouti Imran.
+Ce portfolio d'activité à été imaginé et crée par Saouti Imran.
 
 # LICENCE
 Copyright © 2026 Saouti Imran
