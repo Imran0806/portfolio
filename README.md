@@ -17,7 +17,7 @@ L'accent est mis sur les notions jugées importantes grâce à la mise en gras.
 
 # Activité 1 :
 ## Description : 
-Le but de cette activité est de tester les connaissances des différentes notions de numérique et d'informatique des élèves de S2 selon les attendus du réferentiel
+Le but de cette activité est de tester les connaissances des différentes notions de numérique et d'informatique des élèves de S2 ou S1 selon les attendus du réferentiel
 de FMTTN du tronc commun (FWB).
 Elle consiste en un mots-cachés.
 # Activité 2 :
