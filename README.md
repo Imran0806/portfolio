@@ -1,6 +1,6 @@
 # Portfolio
 # STRUCTURE DU PORTFOLIO :
-## Le portfolio est constitué de 6 activités (Chacune constituée de 3 fichiers) :
+## Le portfolio est constitué de 5 activités (Chacune constituée de 3 fichiers) :
 Je me présente SAOUTI Imran, futur enseignant en plein apprentissage, dans le cadre de mon cours de numérique, je dois préparer un portfolio de 5 activités pour
 des éleves allant du P5 au S3. Les 5 premières activités concerneront chaque partie de mon cours de didactique de numérique (Professeur : Vachaudez Julien)
 ## Fichier modalités :
